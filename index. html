@@ -1,0 +1,40 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Management System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Student Management System</h1>
+<p>Manage Student Records</p>
+</header>
+<div class="container">
+<h2>Add Student</h2>
+<form id="studentForm">
+<input id="name" placeholder="Student Name" required>
+<input id="register_no" placeholder="Register Number" required>
+<input id="department" placeholder="Department" required>
+<input id="email" type="email" placeholder="Email" required>
+<button type="submit">Add Student</button>
+</form>
+<h2>Student Details</h2>
+<input id="search" placeholder="Search Student">
+<table>
+<thead>
+<tr>
+<th>ID</th><th>Name</th><th>Register No</th>
+<th>Department</th><th>Email</th><th>Action</th>
+</tr>
+</thead>
+<tbody id="studentList"></tbody>
+</table>
+<p id="message"></p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
